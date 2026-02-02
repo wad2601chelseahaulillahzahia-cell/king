@@ -19,7 +19,6 @@ Frontend: HTML5, CSS3 (Modern UI/UX), JavaScript (Vanilla)
 Server Lokal: XAMPP / Laragon
 
 ## 📋 Persiapan Database
-Sebelum menjalankan aplikasi, pastikan kamu telah membuat database bernama `king_store` dan menjalankan perintah SQL berikut:
 ```sql
 CREATE TABLE sellers_products (
     id INT AUTO_INCREMENT PRIMARY KEY,
